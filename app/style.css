@@ -1,0 +1,5 @@
+/* CHANGE: your own styles go here. Bootstrap does the rest. */
+/* Keep the content narrow and easy to read on wide screens. */
+main {
+    max-width: 700px;
+}

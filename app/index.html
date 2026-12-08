@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- PAGE 1: lists the items. app.js fills in the list. -->
+<html lang="en">
+<head>
+    <!-- Settings and styles. The viewport line makes the page work on phones. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Items</title> <!-- CHANGE: page title -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Menu: the same on both pages, so change both. "active" marks the current page. -->
+<nav class="navbar navbar-expand bg-body-tertiary border-bottom">
+    <div class="container">
+        <span class="navbar-brand">My Team App</span> <!-- CHANGE: app name -->
+        <div class="navbar-nav">
+            <a class="nav-link active" href="index.html">Items</a>
+            <a class="nav-link" href="add.html">Add item</a>
+        </div>
+    </div>
+</nav>
+<main class="container py-4">
+    <h1 class="h3">Items</h1> <!-- CHANGE: heading -->
+    <!-- Hidden until something goes wrong. -->
+    <div id="message" class="alert alert-danger d-none" role="alert"></div>
+    <!-- app.js adds one row per item here. -->
+    <ul id="list" class="list-group"></ul>
+</main>
+<!-- Loaded last, so the elements above already exist. -->
+<script src="app.js"></script>
+</body>
+</html>
