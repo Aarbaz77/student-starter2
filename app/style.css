@@ -1,5 +1,116 @@
 /* CHANGE: your own styles go here. Bootstrap does the rest. */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 50%, #a18cd1 100%);
+    color: #2d2a32;
+}
+
+/* Vibrant gradient navbar */
+.navbar {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #f093fb 100%) !important;
+    border-bottom: none !important;
+    box-shadow: 0 4px 14px rgba(102, 126, 234, 0.35);
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-weight: 500;
+    border-radius: 999px;
+    padding: 0.4rem 0.9rem !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.nav-link.active {
+    color: #5b21b6 !important;
+    background-color: #ffffff;
+    font-weight: 600;
+}
+
 /* Keep the content narrow and easy to read on wide screens. */
 main {
     max-width: 700px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(45, 42, 50, 0.14);
+}
+
+h1.h3 {
+    font-weight: 700;
+    background: linear-gradient(90deg, #667eea, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.25rem;
+}
+
+/* Colorful list items */
+.list-group-item {
+    border: none;
+    border-left: 5px solid #667eea;
+    border-radius: 10px !important;
+    margin-bottom: 0.6rem;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.list-group-item:nth-child(4n+2) {
+    border-left-color: #ec4899;
+}
+
+.list-group-item:nth-child(4n+3) {
+    border-left-color: #10b981;
+}
+
+.list-group-item:nth-child(4n+4) {
+    border-left-color: #f59e0b;
+}
+
+.list-group-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* Colorful form controls and button */
+.form-label {
+    font-weight: 600;
+    color: #4c1d95;
+}
+
+.form-control {
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 0.25rem rgba(139, 92, 246, 0.25);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #667eea 0%, #ec4899 100%);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.55rem 1.4rem;
+    box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(236, 72, 153, 0.4);
 }
